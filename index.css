@@ -5,4 +5,11 @@
 }
 main {
     margin: auto;
+    margin-top: 250px;
+    background-color: lightgray;
+    height:350px;
+    width: 325px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
 }
